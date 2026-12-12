@@ -114,6 +114,25 @@ Provider diligence: startup eligibility, setup/monthly fees, minimum capital, ow
 ## Delivery order
 Competitor evidence -> categories/templates -> source rights and data validation -> brand and ten UI concepts -> founder selection -> functional simulation MVP -> full independent audit -> financial partner integration and approval. Preserve existing files, do not expand scope without approval.
 
+## Founder-selected UI direction — December 12, 2026
+
+Founder selected options **6, 7 and 4** from the ten-option board (generation 3342c1a4-b5f6-4c12-832e-851292b00edb). Combine option 6's large editorial featured market, option 7's compact market rows with sparklines and option 4's clean category filter chips and market list. Preserve the pink pearl-glass visual system, soft white and rose nacre, beveled translucent panels, centered elegant serif headings, readable black text and restrained spacing. Working brand name FemaleKalshi remains provisional. My-Style reference: https://github.com/emailforgabrielle-commits/My-Style/blob/main/my-style/SKILL.md (private; do not copy private assets into this public repo). Pink is an explicit brand override to the default icy blue.
+
+The original 18-screen concept (generation b6120e0e-3143-48dd-8b11-e70ccb897737) is the layout baseline. Founder approved the sidebar emoji correction (generation ea4fd530-aeb4-4113-ba9f-61317087c153) and requested the same emojis inside actual screen mockups. Approved sidebar mappings: 🎯 Real Markets, ✨ Feminine & Premium, 🔥 Live & Trending; 💄 Beauty, 👗 Fashion, 🎵 Music, 📺 TV & Reality, ✈️ Travel, 💎 Luxury, ⭐ Celebrities. Use these same full-color emojis consistently inside onboarding, category grids, category navigation and matching controls. Do not replace with monochrome outlines. Other category emoji mappings require consistent implementation; preserve readable text labels. Standard navigation: Home, Explore, Trade, Portfolio, Profile. 
+
+Latest concept export: generation 8daa71fd-71e4-43d9-856a-b23eff48a61c, filename a_wide_marketing_style_collage_of_a_mobile_app_ui.png. This is a reference candidate, not an approved final implementation. Visual review found duplicate Search (19 devices for 18 screen labels), removed sidebar, changed home and registration composition, added bow branding, inconsistent emoji mappings and missing demo labels, including an inappropriate LIVE badge. Preserve original layout and approved sidebar, restore consistent emoji mapping in phones, remove duplicate Search, unapproved branding and misleading real-money/live language. All balances, prices, charts and orders in MVP must be conspicuously simulated; no payment activation. No generated celebrity portrait is a licensed production asset. Use authorized imagery only or text/emoji in production. No personal profile data should be committed in the public repository.
+
+Image sync limitation: exact binary reference could not be transferred through the current connector (image read returns opaque image pointer rather than original bytes). Generation IDs are references to the chat exports, not repository image files. Do not substitute screenshots or claim PNGs are committed. Preserve all source images in chat. 
+
+## Next implementation steps
+1. Correct concept board against original 18-screen layout, preserve sidebar and use matching emojis throughout; obtain founder approval.
+2. Recheck competitor's market rules and source taxonomy, expand to 100 candidate templates, verify source access/rights; prioritize official APIs and manually reviewed evidence where automation is not approved.
+3. Choose implementation stack with founder approval; build reusable pink pearl glass UI and 18 screens plus internal administration. No existing architecture changes without approval.
+4. Implement simulation engine (order lifecycle, deterministic ledger, matching, positions, charts, settlement and voids); clearly label demo data and block real money.
+5. Connect permitted real-world sources, verify provenance and freshness, enforce evidence-based resolution.
+6. Run full developer tests and independent end-to-end visual, accessibility, financial arithmetic, data and security audits; capture exact browser/device exports. Fix all FAIL items and retest.
+7. Only then pursue financial provider agreements, regulatory review and production enablement.
+
 ## Single acceptance register
 Export: this planning baseline (PRODUCT_PLAN.md), dated 2026-12-11; exact commit is recorded by GitHub history. PASS applies only to documentation content, not implementation. Review every export after changes; missing evidence = FAIL. Record commit/export, timestamp, concrete evidence and binary result for every correction. Independent review before release.
 
@@ -128,13 +147,19 @@ Export: this planning baseline (PRODUCT_PLAN.md), dated 2026-12-11; exact commit
 | 07 | Source rights and live integration verified | No integrations or rights receipts | FAIL |
 | 08 | Final resolution rules | Candidate concepts only | FAIL |
 | 09 | 100 templates | 40 concepts only | FAIL |
-| 10 | Ten distinct UI concepts and founder approval | No design exports | FAIL |
+| 10 | Ten distinct UI concepts and founder selection | Chat generation 3342c1a4-b5f6-4c12-832e-851292b00edb, ten numbered tiles, founder chose 6/7/4; 2026-12-12 00:27 EST (request time) | PASS |
 | 11 | 18 screen scope and admin | Screen list | PASS |
 | 12 | Functional MVP and simulated ledger | No software export | FAIL |
 | 13 | Simulation isolation and real-money disabled | Documented intent only, no runtime evidence | FAIL |
 | 14 | Full export independent audit | Not performed | FAIL |
 | 15 | Real-money authorization and integration | Deferred; no approvals | FAIL |
 | 16 | Financial routes and top three documented | Deferred research section | PASS |
-| 17 | Exact screenshot review and editorial quality | No UI export | FAIL |
+| 17 | Exact screenshot review and editorial quality | No implemented UI export; latest concept has regressions; 2026-12-12 00:27 EST (request time) | FAIL |
+| 18 | Approved sidebar emojis | Chat generation ea4fd530-aeb4-4113-ba9f-61317087c153; founder said Perfect; 2026-12-12 00:27 EST (request time) | PASS |
+| 19 | Consistent matching emojis inside all relevant phone screens | Latest generation 8daa71fd-71e4-43d9-856a-b23eff48a61c has inconsistent mappings and changed layout; 2026-12-12 00:27 EST (request time) | FAIL |
+| 20 | Preserve all 18 screens and sidebar without duplicates | Latest generation 8daa71fd-71e4-43d9-856a-b23eff48a61c duplicates Search and omits sidebar; 2026-12-12 00:27 EST (request time) | FAIL |
+| 21 | Clearly label simulated data across screens | Latest generation has LIVE badge and missing Demo labels; 2026-12-12 00:27 EST (request time) | FAIL |
+| 22 | Exact image binaries synced to GitHub | No binary transfer receipt; opaque image pointer; 2026-12-12 00:27 EST (request time) | FAIL |
+| 23 | Design decisions and corrections documented in repository | This planning export, Founder-selected UI direction section; 2026-12-12 00:27 EST (request time) | PASS |
 
 This is a consolidated planning record, not a verbatim chat transcript or a completed application. Earlier research links are retained as candidate references, not freshly verified claims.
